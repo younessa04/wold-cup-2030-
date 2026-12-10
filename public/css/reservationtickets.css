@@ -1,0 +1,230 @@
+/* General container styles */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: url('path/to/worldcup-background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+}
+
+
+
+.price-table-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.price-table {
+    width: auto;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.price-table th, .price-table td {
+    padding: 12px 15px;
+    text-align: center;
+}
+
+.price-table th {
+    background-color: #004085;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.price-table td {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.price-table tr:nth-child(even) td {
+    background-color: #e9ecef;
+}
+
+.price-table-title {
+    text-align: left;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #004085;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-left: 195px;
+}
+
+
+.container1 {
+    display: flex;
+    justify-content: left;
+    width: 100%;
+    max-width: 708px;
+    padding: 20px;
+    }
+
+/* Confirmation box styles */
+.confirmation-box {
+    background-color: #004085;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(19, 19, 19, 0.404);
+    width: 68%;
+    max-width: 647px;
+    text-align: center;
+    margin-left: 30px;
+}
+
+.confirmation-box h1 {
+    font-size: 26px;
+    color: #ff9900;
+    margin-bottom: 20px;
+
+}
+
+/* Match details styles */
+.match-details {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.match-details h2 {
+    font-size: 24px;
+    color: #ffffff;
+    margin-bottom: 10px;
+    align-content: center;
+}
+
+.match-details p {
+    font-size: 16px;
+    color: #d1d1d1b7;
+}
+
+/* Form styles */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: #d4d0d0e1;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.flex-column > label {
+    color: #333;
+    font-weight: 600;
+}
+
+.inputForm {
+    
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    transition: border-color 0.3s;
+}
+
+.input {
+    border: 1.5px solid #ced4da;
+    width: 100%;
+    height: 100%;
+    padding: 0 10px;
+    font-size: 16px;
+    border-radius: 10px;
+
+}
+
+.input:focus {
+    outline: none;
+    border-color: #2d79f3;
+
+}
+
+
+
+/* Button styles */
+.button-submit {
+    margin-top: 20px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 10px;
+    height: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button-submit:hover {
+    background-color: #0056b3;
+}
+
+/* Alert styles */
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/* Other styles */
+.p {
+    text-align: center;
+    color: #333;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.btn {
+    margin-top: 10px;
+    width: 100%;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    gap: 10px;
+    border: 1px solid #ededef;
+    background-color: white;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.btn:hover {
+    border-color: #2d79f3;
+}
+.stadium-image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: -56px;
+}
+
+.stadium-image-title {
+    text-align: left;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #004085;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-right: 44px;}
+
+.stadium-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.orange { color: orange; }
+        .red { color: rgba(255, 38, 0, 0.897); }
+        .blue { color: blue; }
+        .green { color: green; }

@@ -1,0 +1,294 @@
+@import url("https://fonts.googleapis.com/css?family=Sacramento");
+@import url("https://fonts.googleapis.com/css?family=Raleway");
+
+:root {
+  --glow-color: hsl(186 100% 69%);
+}
+
+body, h1, h2, h3, p, ul, li {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #004085; /* Set your desired background color with transparency */
+    padding: 0px; /* Add some padding for better visibility */
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 19%;
+    z-index: 1000;
+    transition: top 0.3s;
+}
+
+.logo {
+    width: 13%;
+    height: 100%; /* Adjust the width based on the width of the logo image */
+}
+
+.logo img {
+    width: 80%; /* Ensure the logo image fills the width of its container */
+    height: 100%; /* Allow the height to adjust proportionally */
+}
+
+nav ul {
+    display: flex; /* Change display to flex */
+    justify-content: flex-end; /* Align items to the right */
+    align-items: center; /* Vertically center items */
+    flex-grow: 1; /* Allow the list to grow to fill available space */
+    margin: 0;
+    padding: 0;
+    text-align: right;
+}
+
+nav ul li {
+    margin-left: 20px;
+    margin-right: 20px;
+    list-style: none; /* Remove the default list style */
+}
+
+
+.navbar ul li a.active {
+    color: #ffbb00; /* Set your desired active link color */
+}
+
+.navbar ul li a:hover {
+    color: #ffbb00; /* Set your desired active link color */
+    /* Add any other styling you want for the active link */
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff; /* Set the link color */
+}
+
+.logout {
+    background: url('https://dh3vbjnk0bnfa.cloudfront.net/static/centralauth/images/btn-login-hover.png') no-repeat 5px 5px #484B4F;
+    width: 100px;
+    cursor: pointer;
+    border-radius: 50px;
+    padding: 10px 0;
+    color: White;
+    font-size: 14px;
+    text-align: left;
+    text-indent: 30px;
+    display: inline-block;
+    margin: 0 auto;
+    margin-top: 10px;
+}
+
+.logout:hover {
+    background-image: url('https://dh3vbjnk0bnfa.cloudfront.net/static/centralauth/images/btn-login.png');
+    text-indent: 10px;
+}
+
+.language-dropdown {
+    position: relative;
+    display: inline-block;
+    padding-left: 10px;
+}
+
+.language-options {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.language-options a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.language-options a:hover {
+    background-color: #f1f1f1;
+}
+
+.language-dropdown:hover .language-options {
+    display: block;
+}
+
+.language-dropdown:hover .language-trigger {
+    background-color: #3e8e41;
+}
+
+.log {
+    height: 40px;
+    width: 120px;
+    background-color: rgba(249, 249, 249, 0.13);
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 25%;
+    left: 94%;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 40px rgba(8, 7, 16, 0.6);
+    padding: 50px 25px;
+    display: none;
+    z-index: 1;
+}
+
+#loginOption, #registerOption {
+    width: 50%;
+    margin-left: 27%;
+    display: block;
+    margin-bottom: 10px; /* Add margin between login and register */
+    padding: 8px; /* Add padding for better appearance */
+    text-decoration: none;
+    color: #fff;
+    background-color: #007bff; /* Add a background color */
+    border-radius: 5px;
+}
+
+#loginOption:hover,
+#registerOption:hover {
+    background-color: #0056b3; /* Change background color on hover */
+}
+
+.row {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: nowrap; /* Prevent wrapping to keep all items in a single row */
+    justify-content: space-around;
+    overflow-x: auto; /* Enable horizontal scrolling if needed */
+}
+
+
+.footer {
+    background: #004085;
+    color: rgb(255, 255, 255);
+    font-size: 14px;
+    padding: 60px 0 20px;
+}
+
+.footer p {
+    color: #8a8a8a;
+}
+
+.footer h3 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.footer-col-1, .footer-col-2, .footer-col-3, .footer-col-4 {
+    min-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-col-1 {
+    flex-basis: 30%;
+}
+
+.footer-col-2 {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-col-2 img {
+    width: 200px;
+    margin-bottom: 20px;
+    background-color: #b5b5b5;
+}
+
+.footer-col-3, .footer-col-4 {
+    flex-basis: 12%;
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.app-logo {
+    margin-top: 20px;
+}
+
+.app-logo img {
+    width: 140px;
+}
+
+.footer hr {
+    border: none;
+    background: #b5b5b5;
+    height: 1px;
+    margin: 20px 0;
+}
+
+.copyright {
+    text-align: center;
+}
+
+.container2 {
+    text-align: center;
+    margin: auto;
+    margin-left: 30px;
+    margin-right: 25px;
+    margin-top: 15%; /* Adjust this value to match the height of your navbar */
+    margin-bottom: 15%;
+    min-height: calc(100vh - 20%);
+}
+
+.event {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.event h3 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #333;
+}
+
+.event p {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #666;
+}
+
+.event .button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #000000;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.event .button:hover {
+    background-color: #0056b3;
+    text-decoration: none;
+}
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.alert-success {
+    color: #3c763d;
+    background-color: #dff0d8;
+    border-color: #d6e9c6;
+}
+
+.alert-danger {
+    color: #a94442;
+    background-color: #f2dede;
+    border-color: #ebccd1;
+}
+
+

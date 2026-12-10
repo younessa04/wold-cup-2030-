@@ -1,0 +1,122 @@
+.matches-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; /* ou toute autre valeur selon votre mise en page */
+}
+
+.match-container {
+    width: 100%; /* Largeur totale du conteneur */
+    margin-bottom: 20px;
+    display: flex; /* Afficher les éléments en ligne */
+    margin-top: 50px;
+    background-color: rgb(8, 8, 99);
+    border-radius: 5px;
+    border-top: 10px solid #848484;
+}
+
+.team-container {
+    flex: 1; /* Chaque équipe prendra 50% de l'espace */
+}
+
+.match-details {
+    flex: 2; /* Les détails du match prendront 100% de plus d'espace */
+    padding: 25px 10px;
+} /* Espacement entre les équipes et les détails du match */
+
+.match-details h2 {
+    margin: 0; /* Supprimer les marges par défaut */
+    font-size: 24px; /* Modifier la taille du titre */
+    font-weight: bold; /* Ajouter un style de police en gras */
+    color: #ffffff; /* Changer la couleur du texte */
+}
+
+.match-details p {
+    margin: 10px 0; /* Ajouter de l'espace autour des paragraphes */
+    font-size: 18px; /* Modifier la taille du texte */
+    color: #ffffff; /* Changer la couleur du texte */
+}
+
+.team-logos {
+    padding: 20px;
+    text-align: center;
+}
+
+.team-logos img {
+    margin: 5px;
+}
+
+.team-logos p {
+    margin: 0;
+    font-size: 20px;  /* Supprimer les marges pour un alignement parfait */
+}
+
+/* Button styles */
+button {
+    background-color: #339136;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    transition: background-color 0.3s ease;
+    margin-top: 52px;
+    margin-right: 38px;
+}
+
+button:hover {
+    background-color: #1d6ee7;
+}
+
+p,h1,h2,h3{
+    font-family:Georgia, 'Times New Roman', Times, serif
+    
+}
+p{
+    color: #ffffff;
+}
+.match-container1 {
+    width: 30%; /* Largeur totale du conteneur */
+    margin: 0 auto 20px; /* Marge automatique en haut et en bas, centrage horizontal */
+    display: flex; /* Afficher les éléments en ligne */
+    flex-direction: column; /* Afficher les éléments verticalement */
+    align-items: center; /* Centrer les éléments horizontalement */
+    background-color: rgb(8, 8, 99);
+    border-radius: 5px;
+    border-top: 10px solid #848484;
+    padding: 20px; /* Ajouter un remplissage pour plus d'espace à l'intérieur du conteneur */
+}
+
+h1 {
+    font-family: Arial, sans-serif; /* Utiliser une police de caractères lisible */
+    font-size: 40px; /* Taille de police plus grande */
+    font-weight: bold; /* Texte en gras */
+    color: #ffffff; /* Couleur du texte */
+    margin: 0; /* Supprimer les marges par défaut */
+    text-align: center; /* Centrer le texte */
+}
+
+/* styles.css */
+
+/* Style général pour tous les boutons */
+.btn {
+    font-size: 18px; /* Taille de la police */
+    padding: 10px 20px; /* Rembourrage autour du texte */
+    border-radius: 5px; /* Bordure arrondie */
+    text-decoration: none; /* Supprimer la ligne de lien */
+    display: inline-block; /* Afficher comme élément en ligne */
+}
+
+/* Style pour les boutons de couleur verte */
+.btn-success {
+    background-color: #28a745; /* Couleur de fond verte */
+    border-color: #28a745; /* Couleur de la bordure verte */
+    color: #fff; /* Couleur du texte blanc */
+}
+
+/* Style pour les boutons de couleur rouge */
+.btn-danger {
+    background-color: #dc3545; /* Couleur de fond rouge */
+    border-color: #dc3545; /* Couleur de la bordure rouge */
+    color: #fff; /* Couleur du texte blanc */
+}
